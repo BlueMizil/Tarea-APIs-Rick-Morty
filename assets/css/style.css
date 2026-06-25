@@ -1,0 +1,71 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background-color: #f2f2f2;
+  color: #333;
+  text-align: center;
+}
+
+h1 {
+  color: #000000;
+  text-align: center;
+  margin: 10px;
+}
+
+button {
+  margin-right: 10px;
+  margin-bottom: 15px;
+  padding: 10px 14px;
+  background-color: #7d2e32;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background-color: #ad5156;
+}
+
+#mensaje {
+  font-style: italic;
+  color: #555;
+  text-align: center;
+}
+
+#resultados {
+    text-align: center;
+}
+
+.tarjeta {
+  display: inline-block;
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  margin: 5px;
+  width: 40%;
+  text-align: center;
+  vertical-align: top;
+  box-shadow: 1px 1px 4px rgba(0, 0, 0, 0.15);
+}
+
+.tarjeta img {
+  width: 100px;
+  border-radius: 5px;
+}
+
+.tarjeta p {
+  margin: 4px 0;
+  font-size: 13px;
+}
+
+h2 {
+  color: #000000;
+  border-bottom: 2px solid #7d2e32;
+  display: block;
+  padding-bottom: 3px;
+  width: fit-content;
+  margin: 0 auto 10px auto;
+}
